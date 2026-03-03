@@ -1,0 +1,77 @@
+{
+  "app": {
+    "title": "AI Daily Ideas",
+    "subtitle": "What can AI do today?",
+    "tagline": "Discover daily AI ideas and build something amazing"
+  },
+  "nav": {
+    "home": "Home",
+    "ideas": "Ideas",
+    "submit": "Submit Idea",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero": {
+      "title": "What can AI do today?",
+      "subtitle": "Discover, share, and build AI-powered ideas",
+      "cta": "Explore Ideas",
+      "submit": "Submit Your Idea"
+    },
+    "features": {
+      "discover": {
+        "title": "Discover",
+        "desc": "Browse curated AI ideas from the community"
+      },
+      "share": {
+        "title": "Share",
+        "desc": "Share your own AI project ideas"
+      },
+      "build": {
+        "title": "Build",
+        "desc": "Turn ideas into reality with open implementation"
+      }
+    }
+  },
+  "ideas": {
+    "title": "AI Ideas",
+    "search": "Search ideas...",
+    "filter": "Filter by category",
+    "all": "All",
+    "empty": "No ideas found",
+    "upvote": "Upvote",
+    "submittedBy": "Submitted by"
+  },
+  "submit": {
+    "title": "Submit Your Idea",
+    "back": "Back to Ideas",
+    "form": {
+      "title": "Title",
+      "titlePlaceholder": "Brief, catchy title",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe your idea in detail...",
+      "category": "Category",
+      "categoryPlaceholder": "Select a category",
+      "tags": "Tags",
+      "tagsPlaceholder": "Add tags (comma separated)",
+      "submit": "Submit Idea",
+      "submitting": "Submitting..."
+    }
+  },
+  "auth": {
+    "login": "Login to Continue",
+    "github": "Login with GitHub",
+    "google": "Login with Google",
+    "welcome": "Welcome back!",
+    "logout": "Logout"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit"
+  }
+}

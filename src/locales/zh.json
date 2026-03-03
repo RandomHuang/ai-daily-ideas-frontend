@@ -1,0 +1,77 @@
+{
+  "app": {
+    "title": "AI Daily Ideas",
+    "subtitle": "AI 能做什么？",
+    "tagline": "发现每日 AI 创意，构建惊人项目"
+  },
+  "nav": {
+    "home": "首页",
+    "ideas": "创意",
+    "submit": "提交创意",
+    "login": "登录",
+    "logout": "退出"
+  },
+  "home": {
+    "hero": {
+      "title": "AI 能做什么？",
+      "subtitle": "发现、分享和构建 AI 驱动的想法",
+      "cta": "探索创意",
+      "submit": "提交你的创意"
+    },
+    "features": {
+      "discover": {
+        "title": "发现",
+        "desc": "浏览来自社区的精选 AI 创意"
+      },
+      "share": {
+        "title": "分享",
+        "desc": "分享你自己的 AI 项目想法"
+      },
+      "build": {
+        "title": "构建",
+        "desc": "通过开放实现将想法变为现实"
+      }
+    }
+  },
+  "ideas": {
+    "title": "AI 创意",
+    "search": "搜索创意...",
+    "filter": "按分类筛选",
+    "all": "全部",
+    "empty": "没有找到创意",
+    "upvote": "点赞",
+    "submittedBy": "提交者"
+  },
+  "submit": {
+    "title": "提交你的创意",
+    "back": "返回创意列表",
+    "form": {
+      "title": "标题",
+      "titlePlaceholder": "简洁吸引人的标题",
+      "description": "描述",
+      "descriptionPlaceholder": "详细描述你的想法...",
+      "category": "分类",
+      "categoryPlaceholder": "选择一个分类",
+      "tags": "标签",
+      "tagsPlaceholder": "添加标签（用逗号分隔）",
+      "submit": "提交创意",
+      "submitting": "提交中..."
+    }
+  },
+  "auth": {
+    "login": "登录以继续",
+    "github": "使用 GitHub 登录",
+    "google": "使用 Google 登录",
+    "welcome": "欢迎回来！",
+    "logout": "退出登录"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出错了",
+    "retry": "重试",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑"
+  }
+}
